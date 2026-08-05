@@ -14,6 +14,6 @@ resource "azurerm_resource_group" "chiragblock" {
 }
 
 resource "azurerm_resource_group" "vikasblock" {
-  name     = "vikasresource1"
+  name     = "vikasresource2"
   location = "East US"
 }
