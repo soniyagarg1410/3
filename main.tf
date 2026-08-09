@@ -17,3 +17,13 @@ resource "azurerm_resource_group" "vikasblock" {
   name     = "vikasresource2"
   location = "East US"
 }
+
+resource "azurerm_resource_group" "prashublock" {
+  name     = "prashuresource"
+  location = "East US"
+}
+
+resource "azurerm_resource_group" "chorblock" {
+  name     = "chorresource"
+  location = "East US"
+}
