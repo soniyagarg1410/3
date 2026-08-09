@@ -29,7 +29,7 @@ resource "azurerm_resource_group" "chorblock" {
 }
 
 resource "azurerm_resource_group" "devopsinsect" {
-  name = "devopsinsect-rg"
+  name     = "devopsinsect-rg"
   location = "East US"
 }
 
