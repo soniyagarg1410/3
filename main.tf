@@ -33,3 +33,7 @@ resource "azurerm_resource_group" "devopsinsect" {
   location = "East US"
 }
 
+resource "azurerm_resource_group" "chor2block" {
+  name     = "chor2resource"
+  location = "East US"
+}
